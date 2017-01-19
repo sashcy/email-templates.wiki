@@ -7,3 +7,18 @@ Install the Foundation CLI with this command:
 ```bash
 npm install foundation-cli --global
 ```
+
+## Edit templates
+
+To edit templates, clone git repo:
+
+```bash
+git clone git@github.com:sashcy/email-templates.git projectname
+```
+
+Then open the folder in your command line, and install the needed dependencies:
+
+```bash
+cd projectname
+npm install
+```

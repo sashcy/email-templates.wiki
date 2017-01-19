@@ -1,0 +1,1 @@
+To use this templates, your computer needs Node.js 0.12 or greater and Foundation CLI.

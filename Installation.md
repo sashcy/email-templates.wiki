@@ -8,7 +8,7 @@ Install the Foundation CLI with this command:
 npm install foundation-cli --global
 ```
 
-## Edit templates
+## Download templates
 
 To edit templates, clone git repo:
 

@@ -1,4 +1,4 @@
-To use this templates, your computer needs Node.js 0.12 or greater and Foundation CLI.
+To use this templates, you need Node.js 0.12 or greater and Foundation CLI.
 
 ## Foundation CLI
 
@@ -10,13 +10,13 @@ npm install foundation-cli --global
 
 ## Download templates
 
-To edit templates, clone git repo:
+Clone:
 
 ```bash
 git clone git@github.com:sashcy/email-templates.git projectname
 ```
 
-Then open the folder in your command line, and install the needed dependencies:
+Then open the folder in your command line, and install dependencies:
 
 ```bash
 cd projectname

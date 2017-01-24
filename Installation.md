@@ -16,7 +16,7 @@ Clone:
 git clone git@github.com:sashcy/email-templates.git projectname
 ```
 
-Then open the folder in your command line, and install dependencies:
+Open the folder in your command line, and install dependencies:
 
 ```bash
 cd projectname

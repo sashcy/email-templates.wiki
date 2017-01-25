@@ -4,6 +4,7 @@
 
 ### Layout
 [Grid](Grid.md)
+[[Grid|Grid.md]]
 
 ### Modifiers
 

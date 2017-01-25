@@ -13,6 +13,8 @@
 [[Helpers]]
 
 # Examples
+Copy / Paste html code
+[[Full Width]]
 
 # Running a test
 [[Testing]]

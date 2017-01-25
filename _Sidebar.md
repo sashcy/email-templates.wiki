@@ -1,16 +1,16 @@
-# Installation
+# Setup
 
-# Content Design
+# Design
 
 ### Layout
 [[Grid]]
 
 [[Grid]]
 
-### Modifiers
+### CSS Modifiers
 
-### Helpers
+### CSS Helpers
 
-# Running a test
+# Test
 
-# Build Commands
+# Build

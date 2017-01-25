@@ -1,1 +1,1 @@
-Footer
+Email Style Guide 

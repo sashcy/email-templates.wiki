@@ -6,15 +6,13 @@
 ### Layout
 [[Grid]]
 
-[[Grid]]
-
 ### CSS Modifiers
 [[Modifiers]]
 
 ### CSS Helpers
 [[Helpers]]
 
-# Templates
+# Examples
 
 # Running a test
 [[Testing]]

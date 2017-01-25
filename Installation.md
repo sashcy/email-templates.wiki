@@ -2,7 +2,7 @@ To use this templates, you need Node.js 0.12 or greater and Foundation CLI.
 
 ## Foundation CLI
 
-Install the Foundation CLI with this command:
+Install the Foundation CLI:
 
 ```bash
 npm install foundation-cli --global

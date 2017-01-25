@@ -1,4 +1,4 @@
-# Installation
+# Project Setup
 [[Installation]]
 
 # Content Design
@@ -13,8 +13,6 @@
 [[Helpers]]
 
 # Examples
-Copy / Paste html code
-
 [[Full Width]]
 
 # Running a test

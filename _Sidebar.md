@@ -1,6 +1,6 @@
-# Setup
+# Installation
 
-# Design
+# Content Design
 
 ### Layout
 [[Grid]]
@@ -11,6 +11,6 @@
 
 ### CSS Helpers
 
-# Test
+# Running a test
 
-# Build
+# Build Commands

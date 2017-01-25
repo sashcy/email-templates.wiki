@@ -13,12 +13,12 @@ npm install foundation-cli --global
 Clone:
 
 ```bash
-git clone git@github.com:sashcy/email-templates.git projectname
+git clone git@github.com:sashcy/email-templates.git
 ```
 
-Open the folder (your project name) and install dependencies:
+Open the folder and install dependencies:
 
 ```bash
-cd projectname
+cd email-templates
 npm install
 ```

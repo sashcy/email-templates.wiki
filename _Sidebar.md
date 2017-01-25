@@ -3,8 +3,8 @@
 # Content Design
 
 ### Layout
-[Grid](Grid.md)
-[[Grid|Grid.md]]
+[[Grid]]
+
 [[Grid]]
 
 ### Modifiers

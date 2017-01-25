@@ -14,6 +14,8 @@
 ### CSS Helpers
 [[Helpers]]
 
+# Templates
+
 # Running a test
 [[Testing]]
 

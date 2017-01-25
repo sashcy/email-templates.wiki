@@ -16,7 +16,7 @@ Clone:
 git clone git@github.com:sashcy/email-templates.git
 ```
 
-Open the folder and install dependencies:
+Change directory and install dependencies:
 
 ```bash
 cd email-templates

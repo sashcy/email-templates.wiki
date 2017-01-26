@@ -15,6 +15,8 @@
 # Examples
 [[Full Width]]
 
+[[Two columns]]
+
 # Running a test
 [[Testing]]
 

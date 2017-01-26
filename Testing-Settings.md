@@ -1,5 +1,11 @@
 Testing Settings
 
+## Amazon Web Services (AWS)
+
+## Litmus
+
+## Mail
+
 ## config.json
 
 

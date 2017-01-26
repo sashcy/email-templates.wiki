@@ -6,7 +6,7 @@
 ### Layout
 [[Grid]]
 
-### Elements
+### Components
 [[Elements]]
 
 ### CSS Modifiers

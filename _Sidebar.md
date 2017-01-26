@@ -23,5 +23,11 @@
 # Running a test
 [[Testing]]
 
+[[Manual Testing]]
+
+[[Litmus Testing]]
+
+[[Testing Settings]]
+
 # Build Commands
 [[Build Commands]]

@@ -1,1 +1,1 @@
-A library of css modifiers
+A library of css modifiers to change sizing, spacing and positioning

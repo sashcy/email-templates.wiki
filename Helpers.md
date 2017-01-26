@@ -1,1 +1,1 @@
-A library of css selectors
+A library of default binary css selectors to ensure appearance, behavior or state of components follows binary style guide

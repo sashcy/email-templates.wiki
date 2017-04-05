@@ -15,7 +15,7 @@ Two Columns
 						<table class="contents">
 							<tr>
 								<td>
-									<img src="https://sashcy.github.io/email-templates/test/General-Trading.jpg" width="280" alt="" />
+									<img src="01.jpg" width="280" alt="" />
 								</td>
 							</tr>
 							<tr>
@@ -38,7 +38,7 @@ Two Columns
 						<table class="contents">
 							<tr>
 								<td>
-									<img src="https://sashcy.github.io/email-templates/test/General-Trading.jpg" width="280" alt="" />
+									<img src="01.jpg" width="280" alt="" />
 								</td>
 							</tr>
 							<tr>

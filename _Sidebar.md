@@ -20,6 +20,8 @@
 
 [[Two columns]]
 
+[[Three columns]]
+
 # Running a test
 [[Testing]]
 

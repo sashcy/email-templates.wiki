@@ -1,12 +1,61 @@
-Two Columns email template
+Two Columns
 
 ```html
-<table class="full-width">
-	<tbody>
+<tr>
+	<td class="two-column">
+		<!--[if mso]>
+		<table width="100%">
 		<tr>
-			<td>Left Column</td>
-			<td>Right Column</td>
+		<td width="50%" valign="top">
+		<![endif]-->
+		<div class="column">
+			<table width="100%">
+				<tr>
+					<td class="inner">
+						<table class="contents">
+							<tr>
+								<td>
+									<img src="https://sashcy.github.io/email-templates/test/General-Trading.jpg" width="280" alt="" />
+								</td>
+							</tr>
+							<tr>
+								<td class="text">
+									Content here ...
+								</td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+			</table>
+		</div>
+		<!--[if mso]>
+		</td><td width="50%" valign="top">
+		<![endif]-->
+		<div class="column">
+			<table width="100%">
+				<tr>
+					<td class="inner">
+						<table class="contents">
+							<tr>
+								<td>
+									<img src="https://sashcy.github.io/email-templates/test/General-Trading.jpg" width="280" alt="" />
+								</td>
+							</tr>
+							<tr>
+								<td class="text">
+									Content here ...
+								</td>
+							</tr>
+						</table>
+					</td>
+				</tr>
+			</table>
+		</div>
+		<!--[if mso]>
+		</td>
 		</tr>
-	</tbody>
-</table> 
+		</table>
+		<![endif]-->
+	</td>
+</tr> 
 ```

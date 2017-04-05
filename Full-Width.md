@@ -1,4 +1,4 @@
-Full width email template
+Full width - One Column email template
 
 ```html
 <tr>

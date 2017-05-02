@@ -10,7 +10,7 @@
     <w:anchorlock/>
     <center>
 <![endif]-->
-	<a class="button" href="ADD URL HERE"><span>Buton</span></a>
+	<a class="button" href="ADD URL HERE"><span>Button</span></a>
 <!--[if mso]>
     </center>
   </v:roundrect>

@@ -17,4 +17,6 @@
 <![endif]-->
 ```
 
-#### <!--[if mso]> Change button width / height / url for 
+#### <!--[if mso]> Rendering in Outlook
+
+Change button width / height / url

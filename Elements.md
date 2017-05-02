@@ -17,7 +17,7 @@
 <![endif]-->
 ```
 
-#### <!--[if mso]> Rendering in Outlook
+#### <!--[if mso]> Rendering in Outlook with Outlook Conditional Comments
 
 Change button height and width `style="height:40px; v-text-anchor:middle; width:280px;"`
 

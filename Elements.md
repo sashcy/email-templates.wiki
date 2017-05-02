@@ -19,4 +19,6 @@
 
 #### <!--[if mso]> Rendering in Outlook
 
-Change button width / height / url
+Change button height / width `style="height:40px; v-text-anchor:middle; width:280px;"`
+
+Change button url `href="ADD URL HERE"`

@@ -2,7 +2,8 @@
 
 ```html
 <!--[if mso]>
-  <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="ADD URL HERE" style="height:40px;v-text-anchor:middle;width:280px;" arcsize="8%" stroke="f" fillcolor="#2E8836">
+  <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" 
+  href="ADD URL HERE" style="height:40px;v-text-anchor:middle;width:280px;" arcsize="8%" stroke="f" fillcolor="#2E8836">
     <w:anchorlock/>
     <center>
 <![endif]-->
